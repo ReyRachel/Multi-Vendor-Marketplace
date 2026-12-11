@@ -1,4 +1,4 @@
-﻿# CommerceHarbor
+﻿# Multi-Vendor-Marketplace
 
 A Next.js marketplace application with storefront, account and protected routes, database migrations and integrations for commerce workflows.
 
